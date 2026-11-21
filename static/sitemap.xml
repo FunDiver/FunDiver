@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://fundive.fun/</loc></url>
-  <url><loc>https://fundive.fun/cloudmusic/</loc></url>
-  <url><loc>https://fundive.fun/about/</loc></url>
-  <url><loc>https://fundive.fun/privacypolicy/</loc></url>
-  <url><loc>https://fundive.fun/cloudmusic/privacy/</loc></url>
+  <url><loc>https://fundive.fun/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://fundive.fun/cloudmusic/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://fundive.fun/about/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://fundive.fun/privacypolicy/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://fundive.fun/cloudmusic/privacy/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://fundive.fun/thailand-expat-assistant/</loc></url>
   <url><loc>https://fundive.fun/thailand-expat-assistant/support/</loc></url>
   <url><loc>https://fundive.fun/thailand-expat-assistant/privacy/</loc></url>
